@@ -42,12 +42,12 @@
 </p>
 
 <p align="center">
-  <img src="./synth/skill3.svg" width="49%" alt="AWS Cloud — Lambda, API Gateway, RDS for MySQL, IAM, VPC, Subnets, Security Groups, CloudWatch Logs, Secrets Manager, AWS SAM, CloudFormation, AWS CLI, Boto3, Infrastructure as Code, YAML">
-  <img src="./synth/skill4.svg" width="49%" alt="AI &amp; Machine Learning — PyTorch, TensorFlow, Hugging Face, scikit-learn, XGBoost, NumPy, Pandas, Deep Learning, Neural Networks, CNNs, Transformers, NLP, Model fine-tuning, Gemini API">
+  <img src="./synth/skill3.svg" width="49%" alt="AWS Cloud — Lambda, API Gateway, RDS for MySQL, IAM, VPC, Secrets Manager, AWS SAM, CloudFormation, AWS CLI, Boto3, Infrastructure as Code, YAML">
+  <img src="./synth/skill4.svg" width="49%" alt="AI &amp; Machine Learning — PyTorch, TensorFlow, XGBoost, Deep Learning, Neural Networks, CNNs, Transformers, NLP, Model fine-tuning, Gemini API">
 </p>
 
 <p align="center">
   <img src="./synth/skill5.svg" width="49%" alt="Testing &amp; Automation — Playwright, Selenium WebDriver, Browser automation, Form testing, API testing, Regression testing">
-  <img src="./synth/skill6.svg" width="49%" alt="Tools &amp; Fundamentals — Git, GitHub, Docker, VS Code, WSL2, Data Structures &amp; Algorithms, OOP, Jupyter, Google Colab, KaggleHub">
+  <img src="./synth/skill6.svg" width="49%" alt="Tools &amp; Fundamentals — Docker, WSL2, Data Structures &amp; Algorithms, OOP, Jupyter, Google Colab, KaggleHub">
 </p>
 
