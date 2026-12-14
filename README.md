@@ -1,33 +1,26 @@
-<p>
-  <a href="https://github.com/vedanta-saha">
-    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=vedanta-saha&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F185375961%3Fu%3D889e356f11f0b84431109f17035a74771e9f905e%26v%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=vedanta-saha&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F185375961%3Fu%3D889e356f11f0b84431109f17035a74771e9f905e%26v%3D4&amp;mode=light" alt="vedanta-saha — Architectural Blueprint CAD" width="100%"></picture>
-  </a>
+[![Vedanta Saha, ECE student at IIEST Shibpur working on backend development, AWS and machine learning](./galaxy/map.svg)](https://github.com/Vedanta-Saha?tab=repositories)
+
+<p align="center">I build APIs that handle concurrent requests and tools that test websites in a real browser.</p>
+
+## Brightest stars
+
+<p align="center">
+  <a href="https://github.com/Vedanta-Saha/restaurant-reservations-aws"><img src="./galaxy/reservations.svg" width="49%" alt="AWS Reservations — concurrency-safe booking API with an automatic waitlist"></a>
+  <a href="https://github.com/Vedanta-Saha/ai-powered-test-automation"><img src="./galaxy/agent.svg" width="49%" alt="AI Browser Testing — run plain-English tests with Gemini and Playwright"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Vedanta-Saha/resilient-selenium-automation"><img src="./galaxy/selenium.svg" width="49%" alt="Resilient Selenium — find form fields by label using C# and Selenium"></a>
+  <a href="https://github.com/Vedanta-Saha/BrainDead2025"><img src="./galaxy/braindead.svg" width="49%" alt="BrainDead2025 — prediction models and language model evaluation"></a>
 </p>
 
-<p>
-  <a href="https://github.com/vedanta-saha"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=vedanta-saha&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=vedanta-saha&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=light" alt="@vedanta-saha" height="32"></picture></a>
-  <a href="https://github.com/Vedanta-Saha/restaurant-reservations-aws"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=vedanta-saha&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=restaurant-reservations-aws&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=vedanta-saha&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=restaurant-reservations-aws&amp;mode=light" alt="restaurant-reservations-aws" height="32"></picture></a>
-  <a href="https://github.com/vedanta-saha?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=vedanta-saha&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=vedanta-saha&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=light" alt="Repositories" height="32"></picture></a>
-</p>
+## Elements
 
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=vedanta-saha&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=vedanta-saha&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=light" alt="Selected Repositories" width="100%"></picture>
-</p>
+![Language snapshot — Python 36%, CSS 26%, HTML 15%, TypeScript 15%, JavaScript 8%](./galaxy/languages.svg)
 
-<p>
-  <a href="https://github.com/Vedanta-Saha/restaurant-reservations-aws"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=vedanta-saha&amp;skin=blueprint-cad&amp;i=0&amp;r=restaurant-reservations-aws&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=vedanta-saha&amp;skin=blueprint-cad&amp;i=0&amp;r=restaurant-reservations-aws&amp;mode=light" alt="restaurant-reservations-aws" width="49%"></picture></a>&nbsp;<a href="https://github.com/Vedanta-Saha/ai-powered-test-automation"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=vedanta-saha&amp;skin=blueprint-cad&amp;i=1&amp;r=ai-powered-test-automation&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=vedanta-saha&amp;skin=blueprint-cad&amp;i=1&amp;r=ai-powered-test-automation&amp;mode=light" alt="ai-powered-test-automation" width="49%"></picture></a>
-</p>
+## Transmission
 
-<p>
-  <a href="https://github.com/Vedanta-Saha/resilient-selenium-automation"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=vedanta-saha&amp;skin=blueprint-cad&amp;i=2&amp;r=resilient-selenium-automation&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=vedanta-saha&amp;skin=blueprint-cad&amp;i=2&amp;r=resilient-selenium-automation&amp;mode=light" alt="resilient-selenium-automation" width="49%"></picture></a>&nbsp;<a href="https://github.com/Vedanta-Saha/BrainDead2025"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=vedanta-saha&amp;skin=blueprint-cad&amp;i=3&amp;r=BrainDead2025&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=vedanta-saha&amp;skin=blueprint-cad&amp;i=3&amp;r=BrainDead2025&amp;mode=light" alt="BrainDead2025" width="49%"></picture></a>
+<p align="center">
+  <a href="https://vedanta.is-a.dev/"><img src="./galaxy/portfolio.svg" width="32%" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/vedanta-saha/"><img src="./galaxy/linkedin.svg" width="32%" alt="LinkedIn"></a>
+  <a href="https://github.com/Vedanta-Saha"><img src="./galaxy/github.svg" width="32%" alt="GitHub"></a>
 </p>
-
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=vedanta-saha&amp;skin=blueprint-cad&amp;n=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=vedanta-saha&amp;skin=blueprint-cad&amp;n=2&amp;mode=light" alt="Contribution Activity" width="100%"></picture>
-</p>
-
-<p>
-  <a href="https://github.com/vedanta-saha"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=vedanta-saha&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=vedanta-saha&amp;skin=blueprint-cad&amp;mode=light" alt="vedanta-saha's contribution space shooter" width="100%"></picture></a>
-</p>
-
-<sub>Architectural Blueprint CAD skin · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
